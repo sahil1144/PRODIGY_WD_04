@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sahil Tiwari — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">Sahil<span>Tiwari</span></div>
+      <nav class="menu">
+        <a href="#home" class="m">Home</a>
+        <a href="#about" class="m">About</a>
+        <a href="#skills" class="m">Skills</a>
+        <a href="#projects" class="m">Projects</a>
+        <a href="#contact" class="m">Contact</a>
+      </nav>
+      <div class="hamb" id="hamb"><i class="fa fa-bars"></i></div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <h1>Hi, I'm <span>Sahil</span></h1>
+          <p class="subtitle">A passionate IT enthusiast and frontend developer. I love transforming ideas into elegant web solutions, blending clean design with efficient code to deliver seamless digital experiences.</p>
+          <div class="cta">
+            <a href="#projects" class="btn primary">My Work</a>
+            <a href="#contact" class="btn outline">Contact</a>
+          </div>
+          <div class="pills">
+            <span>HTML • CSS • JS</span>
+            <span>Python • C/C++</span>
+            <span>Git • SQL</span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="photo">
+            <img src="sahil.png" alt="Piyush">
+            <div class="glow"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="panel">
+        <div class="panel-inner">
+          <h2>About</h2>
+          <p>I am pursuing BCA at Mangalmay Institute. I enjoy building practical web tools, solving problems, and learning modern front-end patterns. Fast learner, team player, and focused on clean, maintainable code.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="panel dark">
+        <div class="panel-inner">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <div class="skill"><i class="fab fa-html5"></i><span>HTML & CSS</span></div>
+            <div class="skill"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+            <div class="skill"><i class="fab fa-python"></i><span>Python</span></div>
+            <div class="skill"><i class="fas fa-database"></i><span>SQL</span></div>
+            <div class="skill"><i class="fab fa-git-alt"></i><span>Git</span></div>
+            <div class="skill"><i class="fas fa-brain"></i><span>Problem Solving</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="panel">
+        <div class="panel-inner">
+          <h2>Selected Projects</h2>
+          <div class="work-grid">
+            <article class="work">
+              <h3>Stopwatch App</h3>
+              <p>Responsive stopwatch with laps, pause, and sleek UI.</p>
+              <a class="link" href="#">Open</a>
+            </article>
+            <article class="work">
+              <h3>Tic Tac Toe</h3>
+              <p>Interactive game with AI opponent and win animations.</p>
+              <a class="link" href="#">Play</a>
+            </article>
+            <article class="work">
+              <h3>Landing Page</h3>
+              <p>Modern landing template with smooth interactions.</p>
+              <a class="link" href="#">Preview</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="panel dark">
+        <div class="panel-inner">
+          <h2>Contact</h2>
+          <p class="muted">Phone: 8874659425 · Email: tiwarisahil1144@gmail.com</p>
+          <form id="contactForm" class="contact-form">
+            <input name="name" type="text" placeholder="Your name" required>
+            <input name="email" type="email" placeholder="Your email" required>
+            <textarea name="message" placeholder="Message" rows="5"></textarea>
+            <div class="form-row">
+              <button class="btn primary" type="submit">Send</button>
+              <a class="btn ghost" href="mailto:tiwarisahil1144@gmail.com">Email me</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="f-left">© 2025 Sahil Tiwari</div>
+      <div class="f-right">
+        <a class="social" href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a class="social" href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+        <a class="social" href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
